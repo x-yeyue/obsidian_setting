@@ -1,0 +1,236 @@
+{
+  "main": {
+    "id": "6c8e97a74830542c",
+    "type": "split",
+    "children": [
+      {
+        "id": "a99f0b8111e3cd3c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6fe899f5d65abb24",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "git.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "git"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1a055061b0c2ff0b",
+    "type": "split",
+    "children": [
+      {
+        "id": "906e249fb90cff7e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0087ff7061d89aba",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "8c490abf22701cd1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "0e6d547e971c0123",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 255.5
+  },
+  "right": {
+    "id": "e84d51a630c6069c",
+    "type": "split",
+    "children": [
+      {
+        "id": "3df555d9fc9bd45a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9effca145b4da35f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "d344075aaf06af2c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "git.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "git 的出链列表"
+            }
+          },
+          {
+            "id": "985053d4335b61c5",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "a52456fc8e811492",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "4300f31b92b928a4",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "git.md",
+                "followCursor": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 271.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:新建数据库": false,
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "obsidian-excalidraw-plugin:新建绘图文件": false
+    }
+  },
+  "active": "6fe899f5d65abb24",
+  "lastOpenFiles": [
+    "java_web/img/新建springboot4.png",
+    "java_web/img/新建springboot3.png",
+    "java_web/img/新建springboot2.png",
+    "java_web/img/新建springboot1.png",
+    "java_web/img/Mybatis03.png",
+    "java_web/img/Mybatis02.png",
+    "java_web/img/Mybatis01.png",
+    "java_web/img/basic_requeir_code.png",
+    "java_web/img/basic_requeir_achieve.png",
+    "java_web/img/basic_requeir.png",
+    "java_web/日志技术-Logback.md",
+    "java_web/SpringBoot.md",
+    "java_web/Mybatis.md",
+    "java_web/JDBC.md",
+    "java_web/img",
+    "java_web",
+    "git.md",
+    "class/软件工程.md",
+    "未命名.base",
+    "class/mysql/mysql_数据库基础概念.md",
+    "class/mysql/mysql_视图和触发器.md",
+    "ACM_c++/数论.md",
+    "ACM_c++/分块.md",
+    "ACM_c++/动态规划.md",
+    "ACM_c++/字符串.md",
+    "ACM_c++/c++.md",
+    "class/mysql/mysql_基础操作.md",
+    "class/mysql/mysql_关系代数.md",
+    "未命名.md",
+    "LaTeX.md",
+    "python/虚拟环境.md",
+    "class/mysql/mysql_基础操作.md.tmp.45324.ca05aeac0f42",
+    "class/mysql/mysql_实训.md",
+    "class/数据结构.md",
+    "class/jsp/jsp.md",
+    "未命名 3.base",
+    "未命名 2.base",
+    "未命名 1.base",
+    "复杂度分析与STL选讲/index.md",
+    "class/jsp",
+    "Servlet/Servlet.md",
+    "Servlet/img",
+    "Servlet",
+    "ACM_c++/题解/2025第十六届蓝桥杯javaB组国赛题解.md",
+    "ACM_c++/线段树.md"
+  ]
+}
